@@ -127,3 +127,7 @@ Packaging/Pack_Main      RLL   1      1          100.0%
 - The tool does not check instruction semantics, rung logic, or the vendor XSD. It does not write or change L5X files and does not connect to a controller or vendor software.
 
 All data is synthetic. L5X is a vendor export format; this project is not affiliated with any vendor.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
